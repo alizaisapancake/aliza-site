@@ -1,2 +1,2 @@
-# aliza.github.io
+# aliza-site
 Aliza's Website for Class
